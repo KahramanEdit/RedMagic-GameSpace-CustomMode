@@ -1,0 +1,6 @@
+id=redmagic_zperf_custommode_boot
+name=RedMagic ZPerf Custom Mode
+version=v1.0
+versionCode=1
+author=Clenix/Kahraman
+description=Enables Game Space Custom performance mode on RedMagic 11 Pro (NX809J) by setting ro.vendor.feature.zte_feature_zperf_cube_gpsetting_enabled=true at boot.
