@@ -90,6 +90,7 @@ The exact property and the script contents live inside the module ZIP.
 | **No system files touched** | Only a boot-time property is set |
 | **Trivial to remove** | Delete the module folder, reboot |
 | **Tested on device** | Verified on RedMagic 11 Pro, REDMAGICOS 11.0.18_GB |
+| **Companion APK** | Optional LSPosed module that removes two leftover blemishes of the hidden profile |
 
 ---
 
@@ -114,6 +115,21 @@ To confirm the module unpacked correctly:
 su -c "ls /data/adb/modules/redmagic_zperf_custommode_boot"
 ```
 
+### 3. Companion APK (optional)
+
+Turning the hidden profile on also exposes two gaps the firmware left behind on this build:
+
+- opening the **settings panel** while Özel / Custom is active closes Game Space instead of showing the tuning page;
+- in **landscape**, the four mode buttons drift out of place.
+
+`GameSpaceCustomFix-v1.0.apk` is a small **LSPosed** module that closes both gaps without touching any
+system file. It only acts on the Game Space and Game Assist processes.
+
+1. Install the APK (release asset or the copy in this repository).
+2. LSPosed Manager → enable **GameSpace Custom Fix**.
+3. Scope: **Game Space** + **Game Assist**.
+4. Reboot.
+
 ---
 
 ## 📂 Repository Structure
@@ -124,6 +140,7 @@ RedMagic-GameSpace-CustomMode/
 ├── system.prop
 ├── post-fs-data.sh
 ├── service.sh
+├── GameSpaceCustomFix-v1.0.apk
 ├── LICENSE
 └── README.md
 ```
